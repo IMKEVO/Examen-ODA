@@ -69,3 +69,17 @@ with open(archivo, 'w', newline='') as csvfile:
 
 print(f"Datos guardados en {archivo}")
 
+
+df = pd.read_csv('dispositivos.csv')
+print("Datos de los dispositivos:")
+for index, row in df.iterrows():
+    print(f"ID: {row['ID']}")
+    print(f"Nombre: {row['Nombre']}")
+    print(f"Tipo de equipo: {row['Tipo de equipo']}")
+    print(f"Valor de calibración: {row['valor de calibración']}")
+    print(f"Fecha de mantenimiento: {row['fecha de mantenimiento']}")
+    print("-" * 20) 
+    
+
+
+
