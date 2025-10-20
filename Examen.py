@@ -105,6 +105,13 @@ for index, row in df.iterrows():
             print(f"Fecha de mantenimiento: {row['fecha de mantenimiento']}")
     else:
         print(f"No se encontró ningún dispositivo con el ID {id_buscar}.")
+#----------------------------------
+
+df = pd.read_csv('dispositivos.csv')
+display(df.head())
+
+#busqueda indexada
+#------------------------------------
 
 #para recorrer la busqueda solo por tipo de dispositivo
 indice_tipo_equipo = {}
